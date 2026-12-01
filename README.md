@@ -42,7 +42,7 @@ After that, Vela updates itself.
 - Notes, recordings, screenshots, the Shelf and settings live only on your Mac. We don't have a copy.
 - Your AI keys stay in the Mac's Keychain. AI requests go straight from your Mac to the AI you chose, with your key.
 - Anonymous usage stats and crash reports (no texts, names or files) help fix Vela. In the EU, UK and Switzerland they're off until you say yes; elsewhere you can turn them off in the intro or in Settings → About.
-- Only if you connect the Telegram bot: it keeps copies of what it needs to answer when your Mac is off (notes, reminders, chat history). Disconnect it, and they're deleted.
+- Only if you connect the Telegram bot: it keeps copies of what it needs to answer when your Mac is off (notes, reminders, chat history). They're stored encrypted, chat history is deleted after 3 days, and when you disconnect, all of it is deleted.
 
 The full [privacy policy](PRIVACY.md).
 
@@ -60,7 +60,11 @@ Vela asks for a license key the first time it opens. **The key is free**, and ge
 
 <img src="assets/get-key-checkout.png" alt="The free key page: $0, Get Free Access" width="640">
 
-**3.** Copy your key, paste it into Vela, tick the box and click **Sign In**. One key works on one Mac.
+**3.** The key comes by email from **Creem**, the store that hands out Vela's keys. Copy the key from the email:
+
+<img src="assets/get-key-email.png" alt="The email from Creem with the license key highlighted" width="640">
+
+**4.** Paste it into Vela, tick the box and click **Sign In**. One key works on one Mac.
 
 ---
 
