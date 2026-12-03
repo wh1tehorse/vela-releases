@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wh1tehorse/vela-releases/releases/latest/download/Vela.zip"><b>⬇ Download Vela</b></a>
+  <a href="#install"><b>⬇ Install Vela</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/wh1tehorse/vela-releases/releases/latest">What's new</a>
   &nbsp;·&nbsp;
@@ -25,7 +25,7 @@
 
 ## Install
 
-**The quick way.** Open Terminal and paste:
+Open Terminal, paste this one line and press Return. Don't type anything else before it.
 
 ```bash
 curl -fsSL https://github.com/wh1tehorse/vela-releases/releases/latest/download/install.sh | bash
@@ -33,7 +33,7 @@ curl -fsSL https://github.com/wh1tehorse/vela-releases/releases/latest/download/
 
 It downloads Vela, puts it in Applications and opens it. Run it again any time to reinstall.
 
-**By hand.** Download [Vela.zip](https://github.com/wh1tehorse/vela-releases/releases/latest/download/Vela.zip), open it and drag Vela to Applications. The first time, macOS says it can't check Vela: open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
+If Terminal shows a message about zsh, ignore it: it's a macOS notice, not part of Vela. Vela never asks for your password here.
 
 After that, Vela updates itself.
 
